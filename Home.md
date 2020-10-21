@@ -1,2 +1,3 @@
-#Asignatura Introducción a la programación
+#Asignatura: Introducción a la programación
 Renny poma
+
